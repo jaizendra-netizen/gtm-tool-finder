@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTM Tool Finder by OneGTMLab</title>
+<meta name="description" content="Free, MIT-licensed search over OneGTMLab's directory of GTM tool API reviews, tool comparisons and GTM glossary terms. Python package, command line tool and Microsoft Edge extension.">
+<style>:root{--bg:#fff;--fg:#14181f;--mut:#566070;--ac:#0b57d0;--bd:#d9dee6}@media(prefers-color-scheme:dark){:root{--bg:#10141a;--fg:#e8ecf2;--mut:#9aa6b6;--ac:#8ab4f8;--bd:#2a3340}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:32px 16px}
+h1{font-size:1.8rem;margin:0 0 8px}h2{font-size:1.2rem;margin:28px 0 8px}a{color:var(--ac)}p,li{color:var(--fg)}.mut{color:var(--mut)}
+pre{background:rgba(127,127,127,.12);border:1px solid var(--bd);border-radius:8px;padding:12px;overflow:auto}footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--bd);color:var(--mut)}</style></head>
+<body><main>
+<h1>GTM Tool Finder by OneGTMLab</h1>
+<p class="mut">Free and open source (MIT). Search the OneGTMLab GTM tool directory from the web, your terminal, Python or your browser toolbar.</p>
+<h2>What it covers</h2>
+<ul><li>API reviews for 66 sales and marketing tools: pricing, rate limits, keys and MCP support</li>
+<li>99 head-to-head tool comparisons, such as Apollo vs Clay</li>
+<li>110 plain-English definitions of GTM terms</li></ul>
+<h2>Install</h2>
+<pre>pip install gtm-tool-finder
+gtm-tool-finder apollo
+gtm-tool-finder clay --kind comparison</pre>
+<pre>from gtm_tool_finder import search
+
+for r in search("enrichment", kind="tool"):
+    print(r["name"], r["url"])</pre>
+<p>The list ships inside the package, so it works offline and sends no data anywhere.</p>
+<h2>Links</h2>
+<ul>
+<li><a href="https://www.onegtmlab.dev/tool-directory">GTM Tool Finder web directory on onegtmlab.dev</a></li>
+<li><a href="https://pypi.org/project/gtm-tool-finder/">Python package on PyPI</a></li>
+<li><a href="https://microsoftedge.microsoft.com/addons/detail/fjpbnholihhjmncijpgnimgbapblkhhp">Microsoft Edge extension</a></li>
+<li><a href="https://github.com/jaizendra-netizen/gtm-tool-finder">Source code on GitHub</a></li>
+</ul>
+<footer>Built by <a href="https://www.onegtmlab.dev">OneGTMLab</a>, a GTM engineering agency for B2B SaaS and AI startups. Licence: MIT.</footer>
+</main></body></html>
