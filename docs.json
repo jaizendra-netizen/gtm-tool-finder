@@ -1,0 +1,10 @@
+{
+  "name": "gtm-tool-finder",
+  "description": "Search OneGTMLab's GTM tool directory (tool API reviews, comparisons, glossary) from your terminal or Python.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
